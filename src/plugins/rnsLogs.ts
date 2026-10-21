@@ -1,3 +1,4 @@
+import { moderationTargets } from './moderationIdentity';
 import { randomUUID } from 'crypto';
 import fs from 'fs/promises';
 import path from 'path';
@@ -410,20 +411,20 @@ export const rnsLogs: TPluginProps = (state, options) => {
   }
 
   async function onEntry(data: TPossessedAdminCamera) {
-    if (matchIsEnded) return;
     push({
       currentTime: now(),
       action: 'EntryCamera',
+      ...moderationTargets(data, state.players || [])[0],
       описание: `${data.name} зашёл в админ-камеру`,
       name: data.name,
     });
   }
 
   async function onExit(data: TUnPossessedAdminCamera) {
-    if (matchIsEnded) return;
     push({
       currentTime: now(),
       action: 'ExitCamera',
+      ...moderationTargets(data, state.players || [])[0],
       описание: `${data.name} вышел из админ-камеры`,
       name: data.name,
     });
@@ -542,7 +543,6 @@ export const rnsLogs: TPluginProps = (state, options) => {
   }
 
   async function onAdminAction(data: TAdminAction) {
-    if (matchIsEnded) return;
     let описание = `Действие админа: ${data.action}`;
     let name: string | null = null;
     let details: string | null = null;
@@ -564,14 +564,19 @@ export const rnsLogs: TPluginProps = (state, options) => {
       details = data.reason ?? null;
       описание = `Автобан: ${data.name} (${data.reason})`;
     }
-    push({
-      currentTime: now(),
-      action: 'AdminAction',
-      описание,
-      adminAction: data.action,
-      name,
-      details,
-    });
+    for (const target of moderationTargets(data, state.players || [])) {
+      push({
+        currentTime: now(),
+        action: 'AdminAction',
+        описание,
+        adminAction: data.action,
+        details,
+        ...target,
+        name: target.name || name,
+        squadID: data.squadID || null,
+        teamID: data.teamID || null,
+      });
+    }
   }
 
   async function onNextLayerSet(data: TNextLayerSet) {
