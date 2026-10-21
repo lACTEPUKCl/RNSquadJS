@@ -2,7 +2,13 @@ import EventEmitter from 'events';
 import { afterEach, expect, it, vi } from 'vitest';
 import { EVENTS, UPDATERS_REJECT_TIMEOUT } from '../../constants';
 import { updateCurrentMap } from './updateCurrentMap';
-const fake = vi.hoisted(() => ({ state: null as any }));
+type FakeState = {
+  currentMap: { level: string | null; layer: string | null };
+  coreListener: EventEmitter;
+  logger: { log: () => void };
+  execute: () => Promise<string>;
+};
+const fake = vi.hoisted(() => ({ state: null as FakeState | null }));
 vi.mock('../../serversState', () => ({ getServersState: () => fake.state }));
 afterEach(() => vi.useRealTimers());
 it('captures a synchronous map reply before sending and leaves no listener', async () => {

@@ -1,4 +1,3 @@
-import { moderationTargets } from './moderationIdentity';
 import { randomUUID } from 'crypto';
 import fs from 'fs/promises';
 import path from 'path';
@@ -41,6 +40,7 @@ import {
   getPlayerByName,
   getPlayerBySteamID,
 } from './helpers';
+import { moderationTargets } from './moderationIdentity';
 import { worldActivityEntry } from './worldActivity';
 
 interface LogData {
