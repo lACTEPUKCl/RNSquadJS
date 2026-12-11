@@ -1285,33 +1285,6 @@
       }
     }
   },
-  "Anvil_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "BlackCoast_AAS_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -2199,33 +2172,6 @@
       }
     }
   },
-  "Chora_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Chora_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -2857,62 +2803,6 @@
       }
     }
   },
-  "Fallujah_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Fallujah_Skirmish_v2": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Fallujah_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -3194,26 +3084,6 @@
       "REDFOR": {
         "RGF": ["CombinedArms"],
         "VDV": ["AirAssault", "Support"]
-      }
-    }
-  },
-  "FoolsRoad_Skirmish_v1": {
-    "Team1 / Team2": {
-      "REDFOR": {
-        "RGF": ["LightInfantry"]
-      },
-      "BLUFOR": {
-        "USA": ["LightInfantry"]
-      }
-    }
-  },
-  "FoolsRoad_Skirmish_v2": {
-    "Team1 / Team2": {
-      "REDFOR": {
-        "RGF": ["LightInfantry"]
-      },
-      "BLUFOR": {
-        "USA": ["LightInfantry"]
       }
     }
   },
@@ -5494,48 +5364,6 @@
       }
     }
   },
-  "Harju_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "TLF": ["CombinedArms"]
-      }
-    }
-  },
-  "Harju_Skirmish_v2": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "TLF": ["CombinedArms"]
-      }
-    }
-  },
   "Kamdesh_AAS_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -5955,33 +5783,6 @@
       }
     }
   },
-  "Kamdesh_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Kamdesh_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -6278,33 +6079,6 @@
       "REDFOR": {
         "RGF": ["LightInfantry", "Motorized", "Support", "CombinedArms"],
         "VDV": ["AirAssault", "Support"]
-      }
-    }
-  },
-  "Kohat_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
       }
     }
   },
@@ -7074,33 +6848,6 @@
       }
     }
   },
-  "Kokan_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Kokan_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -7628,33 +7375,6 @@
       }
     }
   },
-  "Lashkar_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Lashkar_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -7961,33 +7681,6 @@
     }
   },
   "Logar_Seed_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Logar_Skirmish_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
         "ADF": ["CombinedArms"],
@@ -8754,69 +8447,6 @@
       }
     }
   },
-  "Manicouagan_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"],
-        "ADF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Manicouagan_Skirmish_v2": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"],
-        "ADF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Manicouagan_Skirmish_v3": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"],
-        "ADF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Mestia_AAS_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -8947,16 +8577,6 @@
       "REDFOR": {
         "RGF": ["CombinedArms"],
         "VDV": ["AirAssault", "Support"]
-      }
-    }
-  },
-  "Mestia_Skirmish_v1": {
-    "Team1 / Team2": {
-      "REDFOR": {
-        "RGF": ["LightInfantry"]
-      },
-      "BLUFOR": {
-        "USA": ["LightInfantry"]
       }
     }
   },
@@ -9394,34 +9014,6 @@
     }
   },
   "Mutaha_Seed_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Mutaha_Skirmish_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
         "ADF": ["CombinedArms"],
@@ -10226,27 +9818,6 @@
       }
     }
   },
-  "Narva_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      }
-    }
-  },
   "Narva_TC_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -10842,27 +10413,6 @@
       }
     }
   },
-  "Sanxian_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
   "Skorpo_Invasion_v1": {
     "Team1": {
       "BLUFOR": {
@@ -11201,27 +10751,6 @@
       }
     }
   },
-  "Skorpo_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "TLF": ["CombinedArms"]
-      }
-    }
-  },
   "Sumari_AAS_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
@@ -11389,33 +10918,6 @@
     }
   },
   "Sumari_Seed_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Sumari_Skirmish_v1": {
     "Team1 / Team2": {
       "BLUFOR": {
         "ADF": ["CombinedArms"],
@@ -11788,90 +11290,6 @@
     }
   },
   "Tallil_Seed_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Tallil_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Tallil_Skirmish_v2": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "ADF": ["CombinedArms"],
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "MEI": ["CombinedArms"],
-        "GFI": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "IMF": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      }
-    }
-  },
-  "Tallil_Skirmish_v3": {
     "Team1 / Team2": {
       "BLUFOR": {
         "ADF": ["CombinedArms"],
@@ -12884,60 +12302,6 @@
         ],
         "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
         "GFI": ["LightInfantry", "Support", "CombinedArms"]
-      }
-    }
-  },
-  "Yehorivka_Skirmish_v1": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "GFI": ["CombinedArms"]
-      }
-    }
-  },
-  "Yehorivka_Skirmish_v2": {
-    "Team1 / Team2": {
-      "BLUFOR": {
-        "BAF": ["CombinedArms"],
-        "CAF": ["CombinedArms"],
-        "USA": ["CombinedArms"],
-        "USMC": ["CombinedArms"],
-        "ADF": ["CombinedArms"],
-        "AFU": ["CombinedArms"]
-      },
-      "PAC": {
-        "PLA": ["CombinedArms"],
-        "PLAAGF": ["CombinedArms"],
-        "PLANMC": ["CombinedArms"]
-      },
-      "REDFOR": {
-        "RGF": ["CombinedArms"],
-        "VDV": ["CombinedArms"]
-      },
-      "INDEPENDENT": {
-        "IMF": ["CombinedArms"],
-        "TLF": ["CombinedArms"],
-        "WPMC": ["CombinedArms"],
-        "GFI": ["CombinedArms"]
       }
     }
   },
@@ -14849,6 +14213,1985 @@
           "CombinedArms"
         ],
         "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"]
+      }
+    }
+  },
+  "AlBasrah_RAAS_v3": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "ADF": ["Mechanized", "AirAssault", "CombinedArms"],
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "MEI": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "GFI": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "Motorized",
+          "Armored",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "BlackCoast_Invasion_v4_CL": {
+    "Team1": {
+      "REDFOR": {
+        "RGF": ["AmphibiousAssault"],
+        "VDV": ["AmphibiousAssault"]
+      },
+      "BLUFOR": {
+        "USMC": ["AmphibiousAssault"],
+        "AFU": ["AmphibiousAssault"]
+      },
+      "PAC": {
+        "PLAAGF": ["AmphibiousAssault"],
+        "PLANMC": ["AmphibiousAssault"]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["Mechanized", "CombinedArms"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "Fallujah_Invasion_v3_CL": {
+    "Team1": {
+      "BLUFOR": {
+        "ADF": ["Mechanized"],
+        "BAF": ["Armored", "Mechanized", "Support"],
+        "CAF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support"
+        ],
+        "USMC": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "INDEPENDENT": {
+        "MEI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ],
+        "GFI": ["Armored", "LightInfantry", "Mechanized", "Support"],
+        "TLF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "WPMC": ["LightInfantry"],
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "PAC": {
+        "PLA": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "PLAAGF": ["Armored", "Mechanized"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support"]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "ADF": ["Mechanized"],
+        "BAF": ["Armored", "Mechanized", "Support"],
+        "CAF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support"
+        ],
+        "USMC": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "INDEPENDENT": {
+        "MEI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ],
+        "GFI": ["Armored", "LightInfantry", "Mechanized", "Support"],
+        "TLF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "WPMC": ["LightInfantry"],
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "PAC": {
+        "PLA": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "PLAAGF": ["Armored", "Mechanized"],
+        "PLANMC": ["Armored", "LightInfantry", "Motorized", "Support"]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support"]
+      }
+    }
+  },
+  "Gorodok_Invasion_v4_CL": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["Mechanized", "CombinedArms"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "Gorodok_Seed_v1_CL": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "ADF": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
+      }
+    }
+  },
+  "Harju_Invasion_v4_CL": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["Mechanized", "CombinedArms"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "TLF": ["Armored", "Mechanized", "Motorized", "Support", "CombinedArms"]
+      }
+    }
+  },
+  "Narva_RAAS_v2_CL": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"]
+      }
+    }
+  },
+  "Skorpo_RAAS_v2_CL": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "Tallil_Invasion_v2_CL": {
+    "Team1": {
+      "BLUFOR": {
+        "ADF": ["Mechanized", "CombinedArms"],
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "MEI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "ADF": ["Mechanized", "CombinedArms"],
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "MEI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      }
+    }
+  },
+  "Yehorivka_RAAS_v3_CL": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "ADF": ["CombinedArms"],
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      }
+    }
+  },
+  "Narva_FT_02_WP": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "USMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"]
+      }
+    }
+  },
+  "OskilRiver_AAS_v1": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"]
+      }
+    }
+  },
+  "OskilRiver_AAS_v2": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"]
+      }
+    }
+  },
+  "OskilRiver_RAAS_v1": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "OskilRiver_Invasion_v1": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["Armored", "Mechanized", "Support", "CombinedArms"],
+        "CAF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["Mechanized", "CombinedArms"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support", "CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "OskilRiver_Invasion_v2": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["Armored", "Mechanized", "Support"],
+        "CAF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "USA": [
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support"
+        ],
+        "USMC": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "ADF": ["Mechanized"],
+        "AFU": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ]
+      },
+      "PAC": {
+        "PLA": ["Armored", "LightInfantry", "Motorized", "Support"],
+        "PLAAGF": ["Armored", "Mechanized"],
+        "PLANMC": ["Armored", "LightInfantry", "Motorized", "Support"]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized"
+        ],
+        "VDV": ["Armored", "Mechanized", "Support"]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support"
+        ],
+        "TLF": ["Armored", "Mechanized", "Motorized", "Support"],
+        "WPMC": ["LightInfantry"],
+        "GFI": ["Armored", "LightInfantry", "Mechanized", "Support"]
+      }
+    }
+  },
+  "OskilRiver_RAAS_v2": {
+    "Team1 / Team2": {
+      "BLUFOR": {
+        "BAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "CAF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USA": [
+          "AirAssault",
+          "LightInfantry",
+          "Motorized",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ],
+        "USMC": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "ADF": ["AirAssault", "Mechanized", "CombinedArms"],
+        "AFU": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "PAC": {
+        "PLA": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "PLAAGF": ["Armored", "Mechanized", "CombinedArms"],
+        "PLANMC": [
+          "AirAssault",
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "REDFOR": {
+        "RGF": [
+          "Armored",
+          "LightInfantry",
+          "Motorized",
+          "Support",
+          "Mechanized",
+          "CombinedArms"
+        ],
+        "VDV": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      },
+      "INDEPENDENT": {
+        "IMF": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "TLF": [
+          "AirAssault",
+          "Armored",
+          "Mechanized",
+          "Motorized",
+          "Support",
+          "CombinedArms"
+        ],
+        "WPMC": ["AirAssault", "LightInfantry", "CombinedArms"],
+        "GFI": [
+          "Armored",
+          "LightInfantry",
+          "Mechanized",
+          "Support",
+          "CombinedArms"
+        ]
+      }
+    }
+  },
+  "OskilRiver_Seed_v1": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "ADF": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "ADF": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
+      }
+    }
+  },
+  "OskilRiver_Seed_v2": {
+    "Team1": {
+      "BLUFOR": {
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "ADF": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
+      }
+    },
+    "Team2": {
+      "BLUFOR": {
+        "BAF": ["CombinedArms"],
+        "CAF": ["CombinedArms"],
+        "USA": ["CombinedArms"],
+        "USMC": ["CombinedArms"],
+        "ADF": ["CombinedArms"],
+        "AFU": ["CombinedArms"]
+      },
+      "PAC": {
+        "PLA": ["CombinedArms"],
+        "PLAAGF": ["CombinedArms"],
+        "PLANMC": ["CombinedArms"]
+      },
+      "REDFOR": {
+        "RGF": ["CombinedArms"],
+        "VDV": ["CombinedArms"]
+      },
+      "INDEPENDENT": {
+        "IMF": ["CombinedArms"],
+        "TLF": ["CombinedArms"],
+        "WPMC": ["CombinedArms"],
+        "GFI": ["CombinedArms"]
       }
     }
   }
